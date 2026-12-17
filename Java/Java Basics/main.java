@@ -10,3 +10,16 @@ class test {
     }
 
 }
+
+/* 
+Convensionalmente, en Java se usa camelCase (primer letra minúscula) para nombrar variables y métodos, 
+y PascalCase (primer letra mayúscula) para nombrar clases.
+*/
+
+/*
+if(condition) {
+    //codigo a ejecutar si la condicion es verdadera
+} else {
+    //codigo a ejecutar si la condicion es falsa
+}
+*/
