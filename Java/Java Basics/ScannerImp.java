@@ -1,5 +1,3 @@
-import java.util.Scanner;
-
 /*
 scanner es una clase en Java que se utiliza para leer la entrada del usuario desde diferentes fuentes, como la consola, archivos o cadenas de texto.
 
@@ -14,10 +12,12 @@ Algunos métodos comunes de la clase Scanner son:
 
 */
 
-public class Main {
+import java.util.Scanner;
+
+public class ScannerImp {
     public static void main(String[] args) {
         
-        try (Scanner scanner = new Scanner(System.in)) {
+        try (java.util.Scanner scanner = new java.util.Scanner(System.in)) {
 
             System.out.print("Ingrese su nombre: ");
             String nombre = scanner.nextLine();  //scanner.nextLine() lee una línea completa de entrada del usuario
