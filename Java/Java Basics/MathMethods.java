@@ -9,6 +9,8 @@ class MathMethods {
         Math.min(a, b)
         Math.abs(value)
         Math.sqrt(value)
+        Math.PI Constant for the value of π
+        Math.E Constant for the value of e
     */
 
 
