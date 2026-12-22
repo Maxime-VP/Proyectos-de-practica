@@ -43,7 +43,7 @@ class LogicalOperators {
         if ((a > 5 || b < 15) && a > b) {
             System.out.println("This will not print because the right side condition is false.");
         } else {
-            System.out.println("Both conditions on the left are false or the right side condition is false.");
+            System.out.println("Both conditions on the left are false or .");
         }
     }
 
