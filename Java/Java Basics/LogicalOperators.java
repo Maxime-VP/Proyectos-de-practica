@@ -46,6 +46,4 @@ class LogicalOperators {
             System.out.println("Both conditions on the left are false or .");
         }
     }
-
-
 }
