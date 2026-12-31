@@ -6,6 +6,5 @@ class Main {
         System.out.println(car.toString());
 
     }
-    
 
 }
